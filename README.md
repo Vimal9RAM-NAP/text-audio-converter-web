@@ -32,7 +32,7 @@ A minimalist, pitch-black, client-side text-to-speech workspace and script edito
 Clone the repository and serve it with any local HTTP server (or simply open index.html in a modern browser):
 
 ```bash
-git clone [https://github.com/Vimal9RAM-NAP/MIMIC-YOU.git](https://github.com/Vimal9RAM-NAP/MIMIC-YOU.git)
+git clone https://github.com/your-username/MIMIC-YOU.git
 cd MIMIC-YOU
 ```
 ## Technical Stack
