@@ -18,7 +18,6 @@ A minimalist, pitch-black, client-side text-to-speech workspace and script edito
 ## Project Structure
 
 ```text
-
 ├── index.html
 └── static/
     ├── css/
